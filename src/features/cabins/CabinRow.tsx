@@ -6,7 +6,7 @@ import styled from "styled-components";
 // import ConfirmDelete from "ui/ConfirmDelete";
 // import Table from "ui/Table";
 
-import { formatCurrency } from "@/utils/helpers";
+import { formatCurrency } from "@/utils";
 // import { useDeleteCabin } from "./useDeleteCabin";
 // import { useCreateCabin } from "./useCreateCabin";
 // import CreateCabinForm from "./CreateCabinForm";

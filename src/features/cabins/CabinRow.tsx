@@ -7,6 +7,7 @@ import styled from "styled-components";
 // import Table from "ui/Table";
 
 import { formatCurrency } from "@/utils";
+import { Cabin as CabinType } from "@/types";
 // import { useDeleteCabin } from "./useDeleteCabin";
 // import { useCreateCabin } from "./useCreateCabin";
 // import CreateCabinForm from "./CreateCabinForm";
@@ -52,7 +53,7 @@ const Discount = styled.div`
   color: var(--color-green-700);
 `;
 
-export default function CabinRow({ cabin }) {
+export default function CabinRow({ cabin }: { cabin: CabinType.IDetails }) {
   const { name, maxCapacity, regularPrice, discount, image } = cabin;
 
   return (

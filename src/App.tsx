@@ -16,7 +16,8 @@ import AppLayout from "@/ui/AppLayout";
 const queryClient = new QueryClient({
   defaultOptions: {
     queries: {
-      staleTime: 1000 * 60, // 1 minute = 60 * 1000 ms
+      // staleTime: 1000 * 60, // 1 minute = 60 * 1000 ms
+      staleTime: 0, // So Always refetch -> data always stale.
     },
   },
 });
